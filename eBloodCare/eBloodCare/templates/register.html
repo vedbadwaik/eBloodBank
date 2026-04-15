@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="POST">
+    <input name="name" placeholder="Name" class="form-control mb-2">
+    <input name="email" placeholder="Email" class="form-control mb-2">
+    <input name="password" placeholder="Password" class="form-control mb-2">
+    <select name="role" class="form-control mb-2">
+        <option value="admin">Admin</option>
+        <option value="bloodbank">Blood Bank</option>
+        <option value="hospital">Hospital</option>
+    </select>
+    <button class="btn btn-primary">Register</button>
+</form>
+<a href="/login">Login</a>
+{% endblock %}
